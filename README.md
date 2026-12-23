@@ -83,9 +83,9 @@ Built with zero frameworks — pure HTML, CSS & JavaScript.
 
 | Repo                                                                            | Stars | PR           |
 | -------------------------------------------------------------------------------- | ----- | ------------ |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm/pull/54832)             | ⭐ 90K+  | #54832 merged |
-| [langchain4j](https://github.com/langchain4j/langchain4j/pull/5341)              | ⭐ 12K+  | #5341 merged |
-| [linkedin/cruise-control](https://github.com/linkedin/cruise-control/pull/2377)  | ⭐ 3K+   | #2377 merged |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm/pull/54832)             | ⭐ 90K+  | #54832 in review |
+| [langchain4j](https://github.com/langchain4j/langchain4j/pull/5341)              | ⭐ 12K+  | #5341 in review |
+| [linkedin/cruise-control](https://github.com/linkedin/cruise-control/pull/2377)  | ⭐ 3K+   | #2377 in review |
 
 ---
 
@@ -102,8 +102,7 @@ open index.html
 ## 📊 Stats
 
 - ⚡ **71,000 RPS** — peak throughput achieved (Sentinel)
-- ⭐ **100K+** — combined stars across repos contributed to
-- 🔀 **3** — production PRs merged
+- 🔀 **3** — open source PRs in review (vLLM, LangChain4j, Cruise Control)
 - 💻 **300+** — LeetCode problems solved
 
 ---

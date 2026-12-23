@@ -1529,8 +1529,8 @@ footer{
     </div>
     <div class="hero-stats reveal rd3">
       <div><div class="hero-stat-val counter" data-t="71" data-s="K">0</div><div class="hero-stat-lbl">Max RPS</div></div>
-      <div><div class="hero-stat-val counter" data-t="15" data-s="K+">0</div><div class="hero-stat-lbl">OSS Stars</div></div>
-      <div><div class="hero-stat-val">3</div><div class="hero-stat-lbl">Merged PRs</div></div>
+      <div><div class="hero-stat-val">2</div><div class="hero-stat-lbl">LMCache Bugs Found</div></div>
+      <div><div class="hero-stat-val">3</div><div class="hero-stat-lbl">PRs in Review</div></div>
     </div>
   </div>
   <div class="hero-right reveal rd2">
@@ -1670,9 +1670,9 @@ footer{
         <div class="proj-metric-row">
           <div class="proj-metric-item"><div class="proj-metric-val orange">38.9</div><div class="proj-metric-lbl">ops/sec</div></div>
           <div class="proj-metric-item"><div class="proj-metric-val blue">28.6ms</div><div class="proj-metric-lbl">p99 latency</div></div>
-          <div class="proj-metric-item"><div class="proj-metric-val green">5.9ms</div><div class="proj-metric-lbl">re-election</div></div>
+          <div class="proj-metric-item"><div class="proj-metric-val green">195ms</div><div class="proj-metric-lbl">re-election</div></div>
         </div>
-        <div class="proj-desc">From-scratch Raft consensus (Ongaro &amp; Ousterhout, 2014) — leader election, log replication with fast-backtrack conflict resolution, and majority-commit rules. Fault-injection tests simulate node crashes and network partitions; found and fixed a real lock-contention bug, cutting re-election stalls from 3,000+ms to 5.9ms. Zero external dependencies.</div>
+        <div class="proj-desc">From-scratch Raft consensus (Ongaro &amp; Ousterhout, 2014) — leader election, log replication with fast-backtrack conflict resolution, and majority-commit rules. Fault-injection tests simulate node crashes and network partitions; found and fixed a real lock-contention bug, cutting re-election stalls from 3,000+ms to about 195ms. Zero external dependencies.</div>
 
         <details class="case-study">
           <summary>Read the full case study</summary>
@@ -1692,7 +1692,7 @@ footer{
               <div class="cs-h">Two Real Bugs Found &amp; Fixed</div>
               <table class="cs-table">
                 <tr><th>Bug</th><th>Root Cause</th><th>Fix</th></tr>
-                <tr><td>Stalled re-election</td><td>Lock held across blocking network calls — node couldn't respond to incoming votes during its own election attempt</td><td>Release lock before making network calls: 3,000+ms → 5.9ms re-election, 7/8 → 8/8 success rate</td></tr>
+                <tr><td>Stalled re-election</td><td>Lock held across blocking network calls — node couldn't respond to incoming votes during its own election attempt</td><td>Release lock before making network calls: 3,000+ms → about 195ms re-election, 7/8 → 8/8 success rate</td></tr>
                 <tr><td>Stale-read race</td><td>Client queried nodes in fixed order, ignoring last-known leader — could hit a follower mid-replication or a dead old leader</td><td>Client now prefers last-known leader first, falls back across cluster</td></tr>
               </table>
             </div>
@@ -1734,7 +1734,7 @@ footer{
               <ul class="cs-list">
                 <li><strong>38.9 ops/sec</strong> write throughput, full consensus + replication path, p99 28.6ms</li>
                 <li><strong>2,195 ops/sec</strong> read throughput (served locally, no consensus round-trip)</li>
-                <li><strong>5.9ms avg</strong> leader re-election after crash (down from 3,000+ms)</li>
+                <li><strong>195ms avg</strong> leader re-election after crash (down from 3,000+ms)</li>
                 <li>Immediate replication on write (vs. waiting for heartbeat tick) <strong>doubled</strong> throughput: 19.6 → 38.9 ops/sec, p99 latency down 58%</li>
               </ul>
             </div>
@@ -2002,7 +2002,7 @@ footer{
       <div class="lesson-proj">RaftKV</div>
       <div class="lesson-title">Lock held across a blocking network call</div>
       <div class="lesson-body">The election-timer loop called into election logic while still holding the node's lock, which included sequential blocking RPC calls to every peer. This blocked the node from responding to incoming votes during its own election attempt, occasionally stalling re-election for 3,000+ms after a partition.</div>
-      <div class="lesson-fix"><strong>Fix:</strong> release the lock before making any network call. Re-election time: 3,000+ms → 5.9ms.</div>
+      <div class="lesson-fix"><strong>Fix:</strong> release the lock before making any network call. Re-election time: 3,000+ms → about 195ms.</div>
     </div>
 
     <div class="lesson-card">
@@ -2050,29 +2050,29 @@ footer{
   <h2 class="sec-title reveal rd1">Open Source <em>& Work</em></h2>
   <div class="exp-list">
     <div class="exp-item reveal">
-      <div class="exp-date">2024<br/>Present</div>
+      <div class="exp-date">Sep 2026</div>
       <div>
         <div class="exp-role">Open Source Contributor — vLLM</div>
         <div class="exp-company"><a href="https://github.com/vllm-project/vllm/pull/54832" target="_blank" style="color:var(--accent);text-decoration:none;">PR #54832 ↗</a> · github.com/vllm-project · 90K+ Stars</div>
-        <div class="exp-desc">Implemented per-modality LoRA tower/connector token-count logic for Phi-4-multimodal (audio + vision), resolving a multi-stage token compression edge case (NeMo conv subsampling, qformer, spatial patch merging). Added unit tests covering both modalities and edge cases.</div>
+        <div class="exp-desc">Implemented per-modality LoRA tower/connector token-count logic for Phi-4-multimodal (audio + vision), resolving a multi-stage token compression edge case (NeMo conv subsampling, qformer, spatial patch merging). Added unit tests covering both modalities and edge cases. PR #54832 is under review.</div>
         <div class="exp-pills"><span class="epill">Python</span><span class="epill">LoRA</span><span class="epill">Multimodal</span><span class="epill">Testing</span></div>
       </div>
     </div>
     <div class="exp-item reveal">
-      <div class="exp-date">2024<br/>Present</div>
+      <div class="exp-date">Jun 2026</div>
       <div>
         <div class="exp-role">Open Source Contributor — LangChain4j</div>
         <div class="exp-company"><a href="https://github.com/langchain4j/langchain4j/pull/5341" target="_blank" style="color:var(--accent);text-decoration:none;">PR #5341 ↗</a> · github.com/langchain4j · 12K+ Stars</div>
-        <div class="exp-desc">Implemented deduplication of overlapping TextSegments in the RAG retrieval pipeline. Added suffix-prefix overlap detection with 9 unit tests and a configurable opt-out flag. PR #5341 merged.</div>
+        <div class="exp-desc">Implemented deduplication of overlapping TextSegments in the RAG retrieval pipeline. Added suffix-prefix overlap detection with 9 unit tests and a configurable opt-out flag. PR #5341 is under review.</div>
         <div class="exp-pills"><span class="epill">Java</span><span class="epill">RAG</span><span class="epill">LLM</span><span class="epill">Testing</span></div>
       </div>
     </div>
     <div class="exp-item reveal rd1">
-      <div class="exp-date">2024<br/>Present</div>
+      <div class="exp-date">Jun 2026</div>
       <div>
         <div class="exp-role">Open Source Contributor — linkedin/cruise-control</div>
         <div class="exp-company"><a href="https://github.com/linkedin/cruise-control/pull/2377" target="_blank" style="color:var(--accent);text-decoration:none;">PR #2377 ↗</a> · github.com/linkedin · 3K+ Stars</div>
-        <div class="exp-desc">Fixed missing EasyMock.verify() calls before reset() in unit tests. PR #2377 merged — all 6 affected tests pass.</div>
+        <div class="exp-desc">Fixed missing EasyMock.verify() calls before reset() in unit tests. PR #2377 is under review.</div>
         <div class="exp-pills"><span class="epill">Java</span><span class="epill">EasyMock</span><span class="epill">Kafka</span></div>
       </div>
     </div>
@@ -2656,8 +2656,8 @@ document.getElementById('kclose').addEventListener('click',function(){document.g
 // ━━━ STATS TICKER ━━━
 (function(){
   var items=[
-    '⚡ 71,000 RPS', '🎯 PR-AUC 0.87', '🔀 3 OSS PRs Merged',
-    '⭐ 15K+ Stars Contributed',
+    '⚡ 71,000 RPS', '🎯 PR-AUC 0.87', '🔀 3 OSS PRs in Review',
+    '🔬 2 LMCache Bugs Found',
     '🏗️ Distributed Systems', '🧠 ML Inference at Scale',
     '📦 3 Systems Projects', '🌍 4 AI Applications'
   ];
