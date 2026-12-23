@@ -26,7 +26,7 @@ Third-year Computer Science student at **Osmania University, Hyderabad** — spe
 | 🧲 | **Magnetic Buttons** — buttons pull toward your cursor |
 | 🃏 | **3D Card Tilt** — project cards rotate in 3D on hover |
 | 🔤 | **Typing Animation** — cycles through roles in the hero |
-| 📊 | **Animated Skill Bars** — colorful gradient bars per language |
+| 📊 | **Skills with proof** — each skill names the projects that use it |
 | 🎯 | **Section Progress Dots** — right-side navigation dots |
 | 📈 | **Stats Ticker** — scrolling achievement highlights |
 | 📸 | **Live Case Studies** — expandable deep-dives on Sentinel, RaftKV, Vektr, and Phantom with real, self-captured screenshots |
@@ -101,7 +101,8 @@ open index.html
 
 ## 📊 Stats
 
-- ⚡ **71,000 RPS** — peak throughput achieved (Sentinel)
+- 🔬 **2** — real LMCache bugs found with Phantom
+- ⚡ **48K RPS** with varied inputs, **71K** when cached (Sentinel)
 - 🔀 **3** — open source PRs in review (vLLM, LangChain4j, Cruise Control)
 - 💻 **300+** — LeetCode problems solved
 

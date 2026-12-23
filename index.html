@@ -4,9 +4,13 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Sameer Ahmed — Software Engineer</title>
-<meta name="description" content="Sameer Ahmed — Software Engineer specializing in distributed systems and ML inference. Hyderabad, India."/>
+<meta name="description" content="Sameer Ahmed builds and tests the systems underneath AI: LLM serving, caching and distributed infrastructure. Open to software engineering internships."/>
 <meta property="og:title" content="Sameer Ahmed — Software Engineer"/>
-<meta property="og:description" content="Building distributed systems, ML inference & open source from scratch."/>
+<meta property="og:description" content="I build and test LLM serving and distributed systems. Open to software engineering internships."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://portfolio-chi-two-1deo18r4x1.vercel.app/"/>
+<meta property="og:image" content="https://portfolio-chi-two-1deo18r4x1.vercel.app/og.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
 <meta name="theme-color" content="#0a0a0a"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"/>
 <style>
@@ -18,8 +22,8 @@
   --border:rgba(255,255,255,0.06);
   --border2:rgba(255,255,255,0.1);
   --text:#f0ede8;
-  --muted:rgba(240,237,232,0.4);
-  --muted2:rgba(240,237,232,0.25);
+  --muted:rgba(240,237,232,0.72);
+  --muted2:rgba(240,237,232,0.56);
   --accent:#e85d9e;
   --accent2:#d44a8a;
   --blue:#4f8ef7;
@@ -855,6 +859,7 @@ nav.scrolled{
 .skill-item-pct{font-family:var(--mono);font-size:10px;color:var(--muted2);letter-spacing:1px;}
 .skill-item-bar{height:3px;background:var(--border2);border-radius:2px;overflow:hidden;margin-bottom:6px;}
 .skill-item-fill{height:100%;width:0;border-radius:2px;transition:width 1.6s cubic-bezier(.4,0,.2,1);}
+.skill-item-proof{font-size:12px;color:var(--muted);line-height:1.5;}
 .skill-item-tag{font-family:var(--mono);font-size:9px;color:var(--muted2);letter-spacing:1.5px;text-transform:uppercase;}
 .skill-tech-cloud{background:var(--surface);border:1px solid var(--border);padding:28px 32px;}
 .tech-pill-wrap{display:flex;flex-wrap:wrap;gap:8px;}
@@ -1439,10 +1444,10 @@ footer{
       <div class="cmd-section">
         <div class="cmd-section-label">Navigate</div>
         <div class="cmd-item" data-href="#about"><span class="cmd-item-icon">👤</span><div class="cmd-item-text"><div class="cmd-item-name">About</div><div class="cmd-item-desc">Background & story</div></div></div>
-        <div class="cmd-item" data-href="#projects"><span class="cmd-item-icon">⚡</span><div class="cmd-item-text"><div class="cmd-item-name">Projects</div><div class="cmd-item-desc">Sentinel, RaftKV, Vektr, Phantom</div></div></div>
+        <div class="cmd-item" data-href="#projects"><span class="cmd-item-icon">⚡</span><div class="cmd-item-text"><div class="cmd-item-name">Projects</div><div class="cmd-item-desc">Phantom, Revenant, Sentinel, Leadline</div></div></div>
         <div class="cmd-item" data-href="#research"><span class="cmd-item-icon">📄</span><div class="cmd-item-text"><div class="cmd-item-name">Research</div><div class="cmd-item-desc">Quantization benchmark, published paper</div></div></div>
         <div class="cmd-item" data-href="#experience"><span class="cmd-item-icon">🔀</span><div class="cmd-item-text"><div class="cmd-item-name">Experience</div><div class="cmd-item-desc">Open source contributions</div></div></div>
-        <div class="cmd-item" data-href="#skills"><span class="cmd-item-icon">🛠️</span><div class="cmd-item-text"><div class="cmd-item-name">Skills</div><div class="cmd-item-desc">Go, Java, Python, Redis, AWS...</div></div></div>
+        <div class="cmd-item" data-href="#skills"><span class="cmd-item-icon">🛠️</span><div class="cmd-item-text"><div class="cmd-item-name">Skills</div><div class="cmd-item-desc">Go, Python, Java, Redis, vLLM</div></div></div>
         <div class="cmd-item" data-href="#cp"><span class="cmd-item-icon">💻</span><div class="cmd-item-text"><div class="cmd-item-name">More Projects</div><div class="cmd-item-desc">NexusNews, GlobalPD, StreetMart...</div></div></div>
         <div class="cmd-item" data-href="#contact"><span class="cmd-item-icon">✉️</span><div class="cmd-item-text"><div class="cmd-item-name">Contact</div><div class="cmd-item-desc">Get in touch</div></div></div>
       </div>
@@ -1516,11 +1521,9 @@ footer{
     <span class="hero-italic reveal rd1">Software Engineer.</span>
     <div class="hero-typed-wrap reveal rd2">$ <span id="typed"></span><span id="tcur"></span></div>
     <p class="hero-desc reveal rd2">
-      Third-year CS student at <strong>Osmania University, Hyderabad</strong>. I build
-      distributed systems, ML inference pipelines, and open source tools —
-      from scratch, with real benchmarks. I read
-      <a href="https://stripe.com/blog/engineering" target="_blank">Stripe</a> and
-      <a href="https://blog.cloudflare.com" target="_blank">Cloudflare</a> engineering blogs for fun.
+      Third-year CS student at <strong>Osmania University, Hyderabad</strong>. I build and test
+      the systems underneath AI: LLM serving, caching and distributed infrastructure.
+      <strong>Open to software engineering internships.</strong>
     </p>
     <div class="hero-ctas reveal rd3">
       <a href="#projects" class="btn-primary">View Projects</a>
@@ -1528,8 +1531,8 @@ footer{
       <a href="https://github.com/sameer-sde" target="_blank" class="btn-secondary">GitHub ↗</a>
     </div>
     <div class="hero-stats reveal rd3">
-      <div><div class="hero-stat-val counter" data-t="71" data-s="K">0</div><div class="hero-stat-lbl">Max RPS</div></div>
       <div><div class="hero-stat-val">2</div><div class="hero-stat-lbl">LMCache Bugs Found</div></div>
+      <div><div class="hero-stat-val">48K</div><div class="hero-stat-lbl">Req/s, 71K Cached</div></div>
       <div><div class="hero-stat-val">3</div><div class="hero-stat-lbl">PRs in Review</div></div>
     </div>
   </div>
@@ -1557,13 +1560,13 @@ footer{
   <div class="about-layout reveal rd2">
     <div class="about-body">
       <p>I'm a third-year Computer Science student at <strong>Osmania University, Hyderabad</strong> — obsessed with building systems that are fast, correct, and resilient under pressure.</p>
-      <p>I don't reach for libraries when I can understand fundamentals by building them. Hand-rolled <strong>HNSW vector indexes</strong>. Atomic rate limiters. <strong>ML inference at 71K RPS</strong>. These aren't side projects — they're proof of depth.</p>
-      <p>I contribute to open source at production-grade repos like <a href="https://github.com/langchain4j/langchain4j" target="_blank">LangChain4j</a> and <a href="https://github.com/linkedin/cruise-control" target="_blank">linkedin/cruise-control</a>, study from <a href="https://stripe.com/blog/engineering" target="_blank">Stripe</a> and <a href="https://blog.cloudflare.com" target="_blank">Cloudflare</a> blogs, and grind competitive programming.</p>
+      <p>I don't reach for libraries when I can understand fundamentals by building them. Hand-rolled <strong>HNSW vector indexes</strong>. Atomic rate limiters. <strong>A test tool that found 2 real bugs in LMCache</strong>. A cluster that finishes an LLM's answer after its server is killed.</p>
+      <p>I have pull requests in review at <a href="https://github.com/vllm-project/vllm/pull/54832" target="_blank">vLLM</a>, <a href="https://github.com/langchain4j/langchain4j" target="_blank">LangChain4j</a> and <a href="https://github.com/linkedin/cruise-control" target="_blank">linkedin/cruise-control</a>, study from <a href="https://stripe.com/blog/engineering" target="_blank">Stripe</a> and <a href="https://blog.cloudflare.com" target="_blank">Cloudflare</a> blogs, and grind competitive programming.</p>
       <div class="about-tags">
         <span class="atag">Distributed Systems</span><span class="atag">ML Inference</span>
         <span class="atag">Open Source</span><span class="atag">Go</span>
         <span class="atag">Java</span><span class="atag">Python</span>
-        <span class="atag">Redis</span><span class="atag">Kubernetes</span><span class="atag">AWS</span>
+        <span class="atag">Redis</span><span class="atag">C++</span><span class="atag">LLM Serving</span>
       </div>
     </div>
     <div class="about-info">
@@ -1581,22 +1584,127 @@ footer{
 <div class="sec-divider"></div>
 <section class="sec" id="projects">
   <div class="sec-label reveal">Selected Work</div>
-  <h2 class="sec-title reveal rd1">Projects <em>/04</em></h2>
+  <h2 class="sec-title reveal rd1">Projects <em>/07</em></h2>
     <div class="proj-grid">
 
     <div class="proj-card proj-card-full">
-      <div class="proj-badge proj-badge-systems">⚡ Systems Engineering</div>
+      <div class="proj-badge proj-badge-systems">🔬 LLM Infrastructure · Testing</div>
       <div class="proj-num">001</div>
-      <div class="proj-name">Sentinel — Real-Time Fraud Detection</div>
-      <div class="proj-stack">Go · Python · XGBoost · ONNX · AWS EC2 · Prometheus</div>
+      <div class="proj-name">Phantom — Deterministic Testing for LLM-Serving KV Caches</div>
+      <div class="proj-stack">Python · vLLM · LMCache · GitHub Actions · PyPI</div>
       <div class="proj-metric-row">
-        <div class="proj-metric-item"><div class="proj-metric-val orange">71K</div><div class="proj-metric-lbl">RPS</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val orange">2</div><div class="proj-metric-lbl">real LMCache bugs</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val green">0</div><div class="proj-metric-lbl">false alarms</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val blue">41→7</div><div class="proj-metric-lbl">events, auto-shrunk</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val purple">58–99%</div><div class="proj-metric-lbl">transfer faults caught</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val orange">0</div><div class="proj-metric-lbl">GPUs needed</div></div>
+      </div>
+      <div class="proj-desc">A weightless model writes a provenance tag (writer, position, prefix hash) into every KV-cache slot instead of K/V vectors, so any slot read by the wrong request is caught exactly. Runs inside real, unmodified vLLM on a laptop CPU with seeded replay and automatic shrinking. Independently found 2 real bugs in LMCache and posted A/B evidence that the upstream fixes work. On PyPI: pip install phantom-kv.</div>
+
+      <details class="case-study">
+        <summary>Read the full case study</summary>
+        <div class="case-study-body">
+
+          <div class="cs-block">
+            <div class="cs-h">The Problem</div>
+            <p class="cs-p">LLM servers get their throughput by sharing GPU memory between users: paged KV blocks, prefix caching, preemption, offloading to CPU or a cache server, and sending KV between machines. When that bookkeeping is wrong, nothing crashes; a request silently reads another user's data, or the cache silently stops working. It is hard to test: a correct cache hit already changes floating-point outputs, the dangerous cases need rare timing, and GPU fuzzing is expensive.</p>
+          </div>
+
+          <div class="cs-block">
+            <div class="cs-h">Approach</div>
+            <p class="cs-p">Replace the model. Phantom has no weights; to the engine it looks like a normal LLM, but in every KV slot it writes a tag whose chain hash identifies the exact prefix, and it checks every slot it reads. Two slots are interchangeable exactly when their chain hashes match, which is the rule prefix caching is allowed to use, so correct sharing never raises an alarm. Borrowing deterministic simulation testing from distributed systems (FoundationDB), one seed fixes the whole run, so failures replay exactly and shrink automatically with delta debugging.</p>
+          </div>
+
+          <div class="cs-block">
+            <div class="cs-h">Key Engineering Decisions</div>
+            <table class="cs-table">
+              <tr><th>Layer</th><th>What it adds</th><th>Win</th></tr>
+              <tr><td>Provenance tags</td><td>(writer, position, BLAKE2b chain hash) in every slot</td><td>Exact oracle, no floating-point noise</td></tr>
+              <tr><td>Output oracle</td><td>Every output checked against the true prompt</td><td>Catches a valid chain for the wrong prompt</td></tr>
+              <tr><td>vLLM plugin</td><td>Out-of-tree model on the CPU backend; vLLM's source untouched</td><td>Real scheduler, real block tables, no GPU</td></tr>
+              <tr><td>In-process stepping</td><td>Drive vLLM one step() at a time</td><td>Aborts land on the exact step; runs replay</td></tr>
+              <tr><td>Shrinker (ddmin)</td><td>Remove events while the failure remains</td><td>41-event seed → 7-event reproduction</td></tr>
+              <tr><td>Evidence counters</td><td>Prefix hits, preemptions, transfers, locks per run</td><td>A clean result proves the path actually ran</td></tr>
+              <tr><td>Trusted Publishing</td><td>GitHub release → PyPI, no stored token</td><td>pip install phantom-kv, signed provenance</td></tr>
+            </table>
+          </div>
+
+          <div class="cs-block">
+            <div class="cs-h">Two Real LMCache Bugs Found Independently</div>
+            <table class="cs-table">
+              <tr><th>Bug</th><th>Root Cause</th><th>Evidence</th></tr>
+              <tr><td>Fast restart never noticed</td><td>vLLM re-registers only after a heartbeat ping fails, and the server answered "fine" even for a worker it had forgotten; a restart shorter than the 10s heartbeat is invisible</td><td>Stores per server lifetime 19, 0, 0, 0 without the fix → 19, 20, 21, 19 with PR #6106</td></tr>
+              <tr><td>Read-lock leak on abort</td><td>A request aborted after its lookup locked cached chunks, but before vLLM scheduled it: the locks are never released and stay for 300s</td><td>Shrunk 41 → 7 events; leaked locks 2 and 3 → 0 with PR #6540</td></tr>
+            </table>
+            <p class="cs-p" style="margin-top:10px;">Both were already reported upstream (issues #4642 and #5656), so instead of filing duplicates I posted the A/B results on the fix PRs.</p>
+          </div>
+
+          <div class="cs-block">
+            <div class="cs-h">Results</div>
+            <ul class="cs-list">
+              <li><strong>0 false alarms</strong> on unmodified vLLM and LMCache, and every seed replays identically</li>
+              <li><strong>Every planted bug class caught:</strong> vLLM's block pool (15–20/20 seeds), KV transfers between two engines (115–199/200), LMCache's own code (10/10)</li>
+              <li><strong>vLLM's CPU offloading:</strong> 21,181 blocks stored and 2,243 loaded back, all verified, no bugs found</li>
+              <li><strong>~300 simulator seeds/s</strong> on one laptop core; failures shrink to 2–13 events</li>
+              <li>Published on <strong>PyPI</strong>, with a technical paper and a blog post; 17 pull requests, all through CI on real vLLM</li>
+            </ul>
+          </div>
+
+          <div class="cs-block">
+            <div class="cs-h">Known Limitations (Documented, Not Oversights)</div>
+            <p class="cs-p">Phantom checks where KV goes, not how it is computed, so it cannot catch a wrong attention kernel. Everything ran on vLLM's CPU backend with a CPU-only LMCache server, so GPU-only paths (CUDA copy streams, NIXL/RDMA transfers) and SGLang are not covered yet.</p>
+          </div>
+
+          <div class="cs-block">
+            <div class="cs-h">What Makes This Different</div>
+            <p class="cs-p">Most testing compares outputs and argues about tolerances. Phantom changes what the model computes so that correctness becomes a hash comparison, then runs it inside the real engine. The lock leak never produced a wrong token; it surfaced only because a replay was not identical, and the shrinker turned it into a 7-event reproduction without guessing.</p>
+          </div>
+
+        </div>
+      </details>
+
+      <a href="https://github.com/sameer-sde/phantom-kv" target="_blank" class="proj-link">View on GitHub ↗</a>
+    </div>
+
+
+    <div class="proj-card proj-card-full">
+      <div class="proj-badge proj-badge-systems">👻 LLM Infrastructure · Fault Tolerance</div>
+      <div class="proj-num">002</div>
+      <div class="proj-name">Revenant — Does an LLM's Answer Survive a Crash?</div>
+      <div class="proj-stack">C++ · Go · Python · MLX</div>
+      <div class="proj-metric-row">
+        <div class="proj-metric-item"><div class="proj-metric-val orange">180</div><div class="proj-metric-lbl">answers interrupted</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val green">0</div><div class="proj-metric-lbl">answers changed</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val blue">1.3s</div><div class="proj-metric-lbl">median pause</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val purple">205</div><div class="proj-metric-lbl">tests</div></div>
+      </div>
+      <div class="proj-desc">A serving cluster with a C++ engine and a Go router that keeps answering when workers are killed or frozen, plus a study of whether the recovered answer is the same one.</div>
+      <details class="case-study">
+        <summary>Read the full case study</summary>
+        <div class="case-study-body">
+<div class="cs-block"><div class="cs-h">See It Happen</div><div class="cs-shots"><div class="cs-shot"><img src="https://github.com/sameer-sde/revenant/raw/main/docs/demo.gif" alt="Worker 1 is killed in the middle of an answer and worker 2 finishes it" loading="lazy"><div class="cs-shot-cap"><strong>Real processes</strong>: worker 1 is killed after 100 tokens, and worker 2 finishes the same answer 3.6 seconds later</div></div></div></div>
+<div class="cs-block"><div class="cs-h">The Problem</div><p class="cs-p">When an LLM server dies in the middle of an answer, another one can rebuild its memory and carry on. But small rounding differences can send the answer down another path, and nothing shows an error.</p></div>
+<div class="cs-block"><div class="cs-h">Results</div><ul class="cs-list"><li><strong>180 answers</strong> cut off by real kills and freezes, <strong>0 changed</strong> (BF16)</li><li>Median pause for answers of up to 400 tokens cut from <strong>7.7s to 1.3s</strong> by keeping cache copies on a standby</li><li>The simple one-pass recovery changed <strong>47 of 76</strong> answers, which is why the method matters</li></ul></div>
+<div class="cs-block"><div class="cs-h">Status</div><p class="cs-p">Experiments, engine and crash recovery work. The cluster is still being extended, and testing it with Phantom is planned.</p></div>
+        </div>
+      </details>
+      <a href="https://github.com/sameer-sde/revenant" target="_blank" class="proj-link">View on GitHub ↗</a>
+    </div>
+
+    <div class="proj-card proj-card-full">
+      <div class="proj-badge proj-badge-systems">⚡ Systems Engineering</div>
+      <div class="proj-num">003</div>
+      <div class="proj-name">Sentinel — Real-Time Fraud Detection</div>
+      <div class="proj-stack">Go · Python · XGBoost · ONNX · Prometheus</div>
+      <div class="proj-metric-row">
+        <div class="proj-metric-item"><div class="proj-metric-val orange">48K</div><div class="proj-metric-lbl">RPS, varied</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val orange">71K</div><div class="proj-metric-lbl">RPS, cached</div></div>
         <div class="proj-metric-item"><div class="proj-metric-val blue">&lt;6ms</div><div class="proj-metric-lbl">p95 latency</div></div>
         <div class="proj-metric-item"><div class="proj-metric-val green">0</div><div class="proj-metric-lbl">errors / 7.8M req</div></div>
         <div class="proj-metric-item"><div class="proj-metric-val purple">0.87</div><div class="proj-metric-lbl">PR-AUC</div></div>
         <div class="proj-metric-item"><div class="proj-metric-val orange">99%</div><div class="proj-metric-lbl">cache hit</div></div>
       </div>
-      <div class="proj-desc">Exported XGBoost to ONNX served via Go HTTP server. Trained on 284K transactions achieving PR-AUC 0.87, 86% recall. Zero-downtime deploys via atomic.Pointer hot-swap and A/B traffic splitting with Prometheus metrics on AWS EC2.</div>
+      <div class="proj-desc">Exported XGBoost to ONNX served via Go HTTP server. Trained on 284K transactions achieving PR-AUC 0.87, 86% recall. Zero-downtime deploys via atomic.Pointer hot-swap and A/B traffic splitting with Prometheus metrics. Load tested on one laptop.</div>
 
       <details class="case-study">
         <summary>Read the full case study</summary>
@@ -1630,7 +1738,7 @@ footer{
           <div class="cs-block">
             <div class="cs-h">Results</div>
             <ul class="cs-list">
-              <li><strong>71,483 RPS</strong> on cache-hot traffic, <strong>53,636 RPS</strong> on mixed traffic</li>
+              <li><strong>71,483 RPS</strong> on cache-hot traffic, <strong>53,636 RPS</strong> on mixed traffic, <strong>48,203 RPS</strong> when every request differs</li>
               <li><strong>5.46ms p95 latency</strong> under mixed load</li>
               <li><strong>Zero errors</strong> across 7.8M requests in k6 load testing</li>
               <li><strong>PR-AUC 0.87</strong>, 86% recall / 74% precision at the tuned threshold</li>
@@ -1643,10 +1751,6 @@ footer{
               <div class="cs-shot">
                 <img src="https://github.com/sameer-sde/sentinel/raw/main/dashboard/screenshots/dashboard-live.png" alt="Sentinel live dashboard with drift detection and A/B test active" loading="lazy">
                 <div class="cs-shot-cap"><strong>Live traffic</strong> — RPS chart, drift detection firing (27 features flagged), A/B test active</div>
-              </div>
-              <div class="cs-shot">
-                <img src="https://github.com/sameer-sde/sentinel/raw/main/dashboard/screenshots/ab-test-variants.png" alt="Sentinel A/B test variant comparison" loading="lazy">
-                <div class="cs-shot-cap"><strong>Real A/B split</strong> — Variant A vs Variant B live prediction counts, model config, load tester</div>
               </div>
             </div>
           </div>
@@ -1663,8 +1767,50 @@ footer{
     </div>
 
     <div class="proj-card">
+      <div class="proj-badge proj-badge-systems">⚡ Distributed Systems</div>
+      <div class="proj-num">004</div>
+      <div class="proj-name">Distributed Rate Limiter</div>
+      <div class="proj-stack">Go · Redis · Lua · Docker · React</div>
+      <div class="proj-metric-row">
+        <div class="proj-metric-item"><div class="proj-metric-val orange">18,769</div><div class="proj-metric-lbl">req/s</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val green">+61%</div><div class="proj-metric-lbl">after tuning</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val blue">15.9ms</div><div class="proj-metric-lbl">p95 latency</div></div>
+      </div>
+      <div class="proj-desc">Four rate limiting algorithms, each running as one atomic Lua script, over three Redis shards on a consistent hash ring.</div>
+      <details class="case-study">
+        <summary>Read the full case study</summary>
+        <div class="case-study-body">
+<div class="cs-block"><div class="cs-h">What I Learned</div><p class="cs-p">The default 10-connection Redis pool was the bottleneck. Raising it to 50 per shard and tuning the server took throughput from 11,657 to 18,769 requests/s and cut p95 latency from 28.1ms to 15.9ms.</p></div>
+<div class="cs-block"><div class="cs-h">Proof</div><div class="cs-shots"><div class="cs-shot"><img src="https://github.com/sameer-sde/ratelimit/raw/main/docs/images/load-test.png" alt="1,000 requests sent, 100 allowed, 900 denied" loading="lazy"><div class="cs-shot-cap"><strong>1,000 requests against a limit of 100</strong>: exactly 100 allowed and 900 denied</div></div></div></div>
+        </div>
+      </details>
+      <a href="https://github.com/sameer-sde/ratelimit" target="_blank" class="proj-link">GitHub ↗</a>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-badge proj-badge-systems">🏗️ AI Agents</div>
+      <div class="proj-num">005</div>
+      <div class="proj-name">Leadline — An AI Agent That Cites Every Number</div>
+      <div class="proj-stack">Python · Gemini · MCP</div>
+      <div class="proj-metric-row">
+        <div class="proj-metric-item"><div class="proj-metric-val green">0</div><div class="proj-metric-lbl">wrong values</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val orange">105/105</div><div class="proj-metric-lbl">bad claims stopped</div></div>
+        <div class="proj-metric-item"><div class="proj-metric-val blue">99</div><div class="proj-metric-lbl">tests</div></div>
+      </div>
+      <div class="proj-desc">Reads vendor quotes and equipment manuals to find the latest safe day to order data center equipment. Built for the Kaya AI Grand Challenge.</div>
+      <details class="case-study">
+        <summary>Read the full case study</summary>
+        <div class="case-study-body">
+<div class="cs-block"><div class="cs-h">How It Stays Correct</div><p class="cs-p">Every value is tied to a sentence in the source PDF, and that sentence is checked before the value is used. Anything unsupported goes to a person instead of being guessed.</p></div>
+<div class="cs-block"><div class="cs-h">Results</div><ul class="cs-list"><li><strong>0 wrong values</strong> on 7 real documents and 39 hand-checked facts, where the model alone gave 2</li><li><strong>105 of 105</strong> deliberately corrupted claims stopped</li><li>About <strong>$0.0035 and 4.4s</strong> per document</li></ul></div>
+        </div>
+      </details>
+      <a href="https://youtu.be/bxzKSafjegQ" target="_blank" class="proj-link">Watch the demo ↗</a> &nbsp; <a href="https://github.com/sameer-sde/leadline" target="_blank" class="proj-link">GitHub ↗</a>
+    </div>
+
+    <div class="proj-card">
         <div class="proj-badge proj-badge-systems">⚡ Distributed Systems</div>
-        <div class="proj-num">002</div>
+        <div class="proj-num">006</div>
         <div class="proj-name">RaftKV — Distributed Key-Value Store with Raft Consensus</div>
         <div class="proj-stack">Python</div>
         <div class="proj-metric-row">
@@ -1752,7 +1898,7 @@ footer{
 
     <div class="proj-card">
       <div class="proj-badge proj-badge-ai">🧠 AI · ML</div>
-      <div class="proj-num">003</div>
+      <div class="proj-num">007</div>
       <div class="proj-name">Vektr — RAG Engine with Hand-Rolled Vector Search</div>
       <div class="proj-stack">Java · Python · Undertow · React</div>
       <div class="proj-metric-row">
@@ -1826,85 +1972,6 @@ footer{
       </details>
 
       <a href="https://github.com/sameer-sde/vektr" target="_blank" class="proj-link">GitHub ↗</a>
-    </div>
-
-    <div class="proj-card proj-card-full">
-      <div class="proj-badge proj-badge-systems">🔬 LLM Infrastructure · Testing</div>
-      <div class="proj-num">004</div>
-      <div class="proj-name">Phantom — Deterministic Testing for LLM-Serving KV Caches</div>
-      <div class="proj-stack">Python · vLLM · LMCache · GitHub Actions · PyPI</div>
-      <div class="proj-metric-row">
-        <div class="proj-metric-item"><div class="proj-metric-val orange">2</div><div class="proj-metric-lbl">real LMCache bugs</div></div>
-        <div class="proj-metric-item"><div class="proj-metric-val green">0</div><div class="proj-metric-lbl">false alarms</div></div>
-        <div class="proj-metric-item"><div class="proj-metric-val blue">41→7</div><div class="proj-metric-lbl">events, auto-shrunk</div></div>
-        <div class="proj-metric-item"><div class="proj-metric-val purple">199/200</div><div class="proj-metric-lbl">transfer faults caught</div></div>
-        <div class="proj-metric-item"><div class="proj-metric-val orange">0</div><div class="proj-metric-lbl">GPUs needed</div></div>
-      </div>
-      <div class="proj-desc">A weightless model writes a provenance tag (writer, position, prefix hash) into every KV-cache slot instead of K/V vectors, so any slot read by the wrong request is caught exactly. Runs inside real, unmodified vLLM on a laptop CPU with seeded replay and automatic shrinking. Independently found 2 real bugs in LMCache and posted A/B evidence that the upstream fixes work. On PyPI: pip install phantom-kv.</div>
-
-      <details class="case-study">
-        <summary>Read the full case study</summary>
-        <div class="case-study-body">
-
-          <div class="cs-block">
-            <div class="cs-h">The Problem</div>
-            <p class="cs-p">LLM servers get their throughput by sharing GPU memory between users: paged KV blocks, prefix caching, preemption, offloading to CPU or a cache server, and sending KV between machines. When that bookkeeping is wrong, nothing crashes; a request silently reads another user's data, or the cache silently stops working. It is hard to test: a correct cache hit already changes floating-point outputs, the dangerous cases need rare timing, and GPU fuzzing is expensive.</p>
-          </div>
-
-          <div class="cs-block">
-            <div class="cs-h">Approach</div>
-            <p class="cs-p">Replace the model. Phantom has no weights; to the engine it looks like a normal LLM, but in every KV slot it writes a tag whose chain hash identifies the exact prefix, and it checks every slot it reads. Two slots are interchangeable exactly when their chain hashes match, which is the rule prefix caching is allowed to use, so correct sharing never raises an alarm. Borrowing deterministic simulation testing from distributed systems (FoundationDB), one seed fixes the whole run, so failures replay exactly and shrink automatically with delta debugging.</p>
-          </div>
-
-          <div class="cs-block">
-            <div class="cs-h">Key Engineering Decisions</div>
-            <table class="cs-table">
-              <tr><th>Layer</th><th>What it adds</th><th>Win</th></tr>
-              <tr><td>Provenance tags</td><td>(writer, position, BLAKE2b chain hash) in every slot</td><td>Exact oracle, no floating-point noise</td></tr>
-              <tr><td>Output oracle</td><td>Every output checked against the true prompt</td><td>Catches a valid chain for the wrong prompt</td></tr>
-              <tr><td>vLLM plugin</td><td>Out-of-tree model on the CPU backend; vLLM's source untouched</td><td>Real scheduler, real block tables, no GPU</td></tr>
-              <tr><td>In-process stepping</td><td>Drive vLLM one step() at a time</td><td>Aborts land on the exact step; runs replay</td></tr>
-              <tr><td>Shrinker (ddmin)</td><td>Remove events while the failure remains</td><td>41-event seed → 7-event reproduction</td></tr>
-              <tr><td>Evidence counters</td><td>Prefix hits, preemptions, transfers, locks per run</td><td>A clean result proves the path actually ran</td></tr>
-              <tr><td>Trusted Publishing</td><td>GitHub release → PyPI, no stored token</td><td>pip install phantom-kv, signed provenance</td></tr>
-            </table>
-          </div>
-
-          <div class="cs-block">
-            <div class="cs-h">Two Real LMCache Bugs Found Independently</div>
-            <table class="cs-table">
-              <tr><th>Bug</th><th>Root Cause</th><th>Evidence</th></tr>
-              <tr><td>Fast restart never noticed</td><td>vLLM re-registers only after a heartbeat ping fails, and the server answered "fine" even for a worker it had forgotten; a restart shorter than the 10s heartbeat is invisible</td><td>Stores per server lifetime 19, 0, 0, 0 without the fix → 19, 20, 21, 19 with PR #6106</td></tr>
-              <tr><td>Read-lock leak on abort</td><td>A request aborted after its lookup locked cached chunks, but before vLLM scheduled it: the locks are never released and stay for 300s</td><td>Shrunk 41 → 7 events; leaked locks 2 and 3 → 0 with PR #6540</td></tr>
-            </table>
-            <p class="cs-p" style="margin-top:10px;">Both were already reported upstream (issues #4642 and #5656), so instead of filing duplicates I posted the A/B results on the fix PRs.</p>
-          </div>
-
-          <div class="cs-block">
-            <div class="cs-h">Results</div>
-            <ul class="cs-list">
-              <li><strong>0 false alarms</strong> on unmodified vLLM and LMCache, and every seed replays identically</li>
-              <li><strong>Every planted bug class caught:</strong> vLLM's block pool (15–20/20 seeds), KV transfers between two engines (115–199/200), LMCache's own code (10/10)</li>
-              <li><strong>vLLM's CPU offloading:</strong> 21,181 blocks stored and 2,243 loaded back, all verified, no bugs found</li>
-              <li><strong>~300 simulator seeds/s</strong> on one laptop core; failures shrink to 2–13 events</li>
-              <li>Published on <strong>PyPI</strong>, with a technical paper and a blog post; 17 pull requests, all through CI on real vLLM</li>
-            </ul>
-          </div>
-
-          <div class="cs-block">
-            <div class="cs-h">Known Limitations (Documented, Not Oversights)</div>
-            <p class="cs-p">Phantom checks where KV goes, not how it is computed, so it cannot catch a wrong attention kernel. Everything ran on vLLM's CPU backend with a CPU-only LMCache server, so GPU-only paths (CUDA copy streams, NIXL/RDMA transfers) and SGLang are not covered yet.</p>
-          </div>
-
-          <div class="cs-block">
-            <div class="cs-h">What Makes This Different</div>
-            <p class="cs-p">Most testing compares outputs and argues about tolerances. Phantom changes what the model computes so that correctness becomes a hash comparison, then runs it inside the real engine. The lock leak never produced a wrong token; it surfaced only because a replay was not identical, and the shrinker turned it into a 7-event reproduction without guessing.</p>
-          </div>
-
-        </div>
-      </details>
-
-      <a href="https://github.com/sameer-sde/phantom-kv" target="_blank" class="proj-link">View on GitHub ↗</a>
     </div>
 
   </div>
@@ -2082,7 +2149,7 @@ footer{
         <div class="exp-role">Self-Directed Systems Engineer</div>
         <div class="exp-company">Independent · Hyderabad, India</div>
         <div class="exp-desc">Studied Designing Data-Intensive Applications + Stripe/Cloudflare blogs. Built consistent hashing, LRU caching, HNSW vector search, and atomic concurrency from scratch outside coursework.</div>
-        <div class="exp-pills"><span class="epill">Go</span><span class="epill">Java</span><span class="epill">Python</span><span class="epill">Redis</span><span class="epill">AWS</span><span class="epill">GCP</span></div>
+        <div class="exp-pills"><span class="epill">Go</span><span class="epill">Java</span><span class="epill">Python</span><span class="epill">Redis</span><span class="epill">GCP</span></div>
       </div>
     </div>
   </div>
@@ -2108,93 +2175,42 @@ footer{
 <div class="sec-divider"></div>
 <section class="sec" id="skills">
   <div class="sec-label">Stack</div>
-  <h2 class="sec-title">Skills</h2>
+  <h2 class="sec-title">Skills <em>& where I used them</em></h2>
   <div class="skills-showcase">
 
     <div class="skill-category">
-      <div class="skill-cat-header">
-        <span class="skill-cat-icon">⚡</span>
-        <span class="skill-cat-name">Languages</span>
-      </div>
+      <div class="skill-cat-header"><span class="skill-cat-icon">⚡</span><span class="skill-cat-name">Languages</span></div>
       <div class="skill-items-grid">
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">Go</span><span class="skill-item-pct">90%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="90" style="background:linear-gradient(90deg,#00ADD8,#00D4FF)"></div></div>
-          <div class="skill-item-tag">Primary</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">Java</span><span class="skill-item-pct">85%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="85" style="background:linear-gradient(90deg,#F89820,#FDB94E)"></div></div>
-          <div class="skill-item-tag">Primary</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">Python</span><span class="skill-item-pct">82%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="82" style="background:linear-gradient(90deg,#3776AB,#4B9FDB)"></div></div>
-          <div class="skill-item-tag">Primary</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">JavaScript</span><span class="skill-item-pct">70%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="70" style="background:linear-gradient(90deg,#F7DF1E,#FAE96B)"></div></div>
-          <div class="skill-item-tag">Secondary</div>
-        </div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Go</span></div><div class="skill-item-proof">Used in Sentinel, Rate Limiter, Revenant router</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Python</span></div><div class="skill-item-proof">Used in Phantom, Leadline, RaftKV</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Java</span></div><div class="skill-item-proof">Used in Vektr, LangChain4j PR</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">C++</span></div><div class="skill-item-proof">Used in Revenant engine</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">JavaScript</span></div><div class="skill-item-proof">Used in React dashboards, Sarkari Saathi</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Kotlin</span></div><div class="skill-item-proof">Used in Thehro Android app</div></div>
       </div>
     </div>
 
     <div class="skill-category">
-      <div class="skill-cat-header">
-        <span class="skill-cat-icon">🏗️</span>
-        <span class="skill-cat-name">Infrastructure</span>
-      </div>
+      <div class="skill-cat-header"><span class="skill-cat-icon">🏗️</span><span class="skill-cat-name">Systems</span></div>
       <div class="skill-items-grid">
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">Distributed Systems</span><span class="skill-item-pct">88%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="88" style="background:linear-gradient(90deg,#e85d9e,#d44a8a)"></div></div>
-          <div class="skill-item-tag">Expert</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">Redis / Kafka</span><span class="skill-item-pct">84%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="84" style="background:linear-gradient(90deg,#DC382D,#E85A53)"></div></div>
-          <div class="skill-item-tag">Advanced</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">Docker / Kubernetes</span><span class="skill-item-pct">78%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="78" style="background:linear-gradient(90deg,#2496ED,#4BAEF0)"></div></div>
-          <div class="skill-item-tag">Advanced</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">AWS / GCP</span><span class="skill-item-pct">75%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="75" style="background:linear-gradient(90deg,#FF9900,#FFB23F)"></div></div>
-          <div class="skill-item-tag">Proficient</div>
-        </div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Distributed systems</span></div><div class="skill-item-proof">Used in RaftKV, Rate Limiter, Revenant</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Redis and Lua</span></div><div class="skill-item-proof">Used in Rate Limiter</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Docker</span></div><div class="skill-item-proof">Used in Rate Limiter, Sarkari Saathi</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">PostgreSQL</span></div><div class="skill-item-proof">Used in Meeting Agent, Flock</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Prometheus</span></div><div class="skill-item-proof">Used in Sentinel</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Google Cloud</span></div><div class="skill-item-proof">Used in Hyderabad Food Trail</div></div>
       </div>
     </div>
 
     <div class="skill-category">
-      <div class="skill-cat-header">
-        <span class="skill-cat-icon">🧠</span>
-        <span class="skill-cat-name">ML & AI</span>
-      </div>
+      <div class="skill-cat-header"><span class="skill-cat-icon">🧠</span><span class="skill-cat-name">ML & AI</span></div>
       <div class="skill-items-grid">
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">ML Inference / ONNX</span><span class="skill-item-pct">80%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="80" style="background:linear-gradient(90deg,#a855f7,#c084fc)"></div></div>
-          <div class="skill-item-tag">Advanced</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">XGBoost / scikit-learn</span><span class="skill-item-pct">75%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="75" style="background:linear-gradient(90deg,#189AB4,#2DBDD9)"></div></div>
-          <div class="skill-item-tag">Proficient</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">Vector Search / RAG</span><span class="skill-item-pct">82%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="82" style="background:linear-gradient(90deg,#22c55e,#4ade80)"></div></div>
-          <div class="skill-item-tag">Advanced</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-item-top"><span class="skill-item-name">Claude / Anthropic API</span><span class="skill-item-pct">85%</span></div>
-          <div class="skill-item-bar"><div class="skill-item-fill" data-w="85" style="background:linear-gradient(90deg,#D97706,#F59E0B)"></div></div>
-          <div class="skill-item-tag">Advanced</div>
-        </div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">LLM serving: vLLM, LMCache</span></div><div class="skill-item-proof">Used in Phantom, vLLM PR</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">ONNX and XGBoost</span></div><div class="skill-item-proof">Used in Sentinel</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Vector search and RAG</span></div><div class="skill-item-proof">Used in Vektr</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">AI agents and MCP</span></div><div class="skill-item-proof">Used in Leadline</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">MLX and quantization</span></div><div class="skill-item-proof">Used in Benchmark paper, Revenant</div></div>
+        <div class="skill-item"><div class="skill-item-top"><span class="skill-item-name">Claude and Gemini APIs</span></div><div class="skill-item-proof">Used in Deadline Detective, Leadline</div></div>
       </div>
     </div>
 
@@ -2207,18 +2223,14 @@ footer{
         <span class="tech-pill" style="--c:#E6522C">Prometheus</span>
         <span class="tech-pill" style="--c:#7D64FF">k6</span>
         <span class="tech-pill" style="--c:#336791">PostgreSQL</span>
-        <span class="tech-pill" style="--c:#00B5E2">gRPC</span>
-        <span class="tech-pill" style="--c:#6DB33F">Spring Boot</span>
         <span class="tech-pill" style="--c:#009688">FastAPI</span>
         <span class="tech-pill" style="--c:#61DAFB">React</span>
         <span class="tech-pill" style="--c:#FCC624">Linux</span>
         <span class="tech-pill" style="--c:#F05032">Git</span>
-        <span class="tech-pill" style="--c:#326CE5">Kubernetes</span>
         <span class="tech-pill" style="--c:#2088FF">CI/CD</span>
         <span class="tech-pill" style="--c:#646CFF">Vite</span>
         <span class="tech-pill" style="--c:#88C0D0">sentence-transformers</span>
         <span class="tech-pill" style="--c:#7080AA">Lua</span>
-        <span class="tech-pill" style="--c:#0078D4">Azure</span>
       </div>
     </div>
 
@@ -2290,6 +2302,34 @@ footer{
   <div class="sec-label">All Work</div>
   <h2 class="sec-title">More Projects</h2>
   <div class="all-proj-grid">
+
+    <div class="ap-card">
+      <div class="proj-badge proj-badge-ai">🗣️ Voice · Public Services</div>
+      <div class="ap-top"><div class="ap-title">Sarkari Saathi — Find Government Support by Speaking</div><div class="ap-links"><a href="https://github.com/sameer-sde/sarkari-saathi" target="_blank" class="ap-link">GitHub ↗</a></div></div>
+      <div class="ap-meta">JavaScript · Node.js · Docker</div>
+      <div class="ap-desc">Voice assistant that helps people in Telangana find welfare schemes in Telugu, Hindi or English, with the official rule behind each answer. Built for the Scaler × Wispr Flow hackathon.</div>
+    </div>
+
+    <div class="ap-card">
+      <div class="proj-badge proj-badge-ai">✋ Hackathon · Team Lead</div>
+      <div class="ap-top"><div class="ap-title">Thehro — Stops Payments Made Under Pressure</div><div class="ap-links"><a href="https://github.com/sameer-sde/thehro/blob/main/docs/Thehro_demo.mp4" target="_blank" class="ap-link">Demo ↗</a><a href="https://github.com/sameer-sde/thehro" target="_blank" class="ap-link">GitHub ↗</a></div></div>
+      <div class="ap-meta">Kotlin · FastAPI · scikit-learn</div>
+      <div class="ap-desc">Notices when a bank customer is paying under pressure from a scam caller and holds only that payment. Built by a team of three at the RAKSHAM hackathon (IIT Delhi × Amazon).</div>
+    </div>
+
+    <div class="ap-card">
+      <div class="proj-badge proj-badge-ai">📝 AI · Meetings</div>
+      <div class="ap-top"><div class="ap-title">Meeting Agent — AI Notetaker for Teams and Meet</div><div class="ap-links"><a href="https://meeting-agent-alpha.vercel.app" target="_blank" class="ap-link live">Live ↗</a><a href="https://github.com/sameer-sde/meeting-agent" target="_blank" class="ap-link">GitHub ↗</a></div></div>
+      <div class="ap-meta">Python · Flask · PostgreSQL · Gemini</div>
+      <div class="ap-desc">Joins calls, understands Hindi, Telugu and English, and emails a report about 2 minutes after the call ends.</div>
+    </div>
+
+    <div class="ap-card">
+      <div class="proj-badge proj-badge-ai">🛒 Startup · Founder</div>
+      <div class="ap-top"><div class="ap-title">Flock — Group Grocery Buying</div><div class="ap-links"><a href="https://www.flockgrocery.in" target="_blank" class="ap-link live">Live ↗</a></div></div>
+      <div class="ap-meta">React · Supabase · PostgreSQL</div>
+      <div class="ap-desc">Families in a housing society order groceries together, and prices drop as more flats join. Launching soon.</div>
+    </div>
 
     <div class="ap-card ap-card-full">
       <div class="proj-badge proj-badge-ai">🧠 AI · React · Live Data</div>
@@ -2377,7 +2417,7 @@ footer{
     <div class="blog-card">
       <div class="blog-num">001 · dev.to</div>
       <div class="blog-title">How I Built a Real-Time Fraud Detection System That Handles 71,000 RPS at p95 &lt;6ms</div>
-      <div class="blog-tags"><span class="blog-tag">Go</span><span class="blog-tag">ML</span><span class="blog-tag">ONNX</span><span class="blog-tag">AWS</span></div>
+      <div class="blog-tags"><span class="blog-tag">Go</span><span class="blog-tag">ML</span><span class="blog-tag">ONNX</span></div>
       <a href="https://dev.to/sameer_ahmed_/how-i-built-a-real-time-fraud-detection-system-that-handles-71000-rps-at-p95-6ms-205k" target="_blank" class="blog-link">Read on dev.to ↗</a>
     </div>
     <div class="blog-card">
@@ -2473,7 +2513,7 @@ window.addEventListener('scroll',function(){
 });
 
 // TICKER
-var words=['DISTRIBUTED SYSTEMS','GO','JAVA','PYTHON','REDIS','KAFKA','KUBERNETES','AWS','GCP','OPEN SOURCE','ML INFERENCE','ONNX','XGBOOST','PROMETHEUS','DOCKER','GRPC','REACT','FASTAPI','SPRING BOOT'];
+var words=['DISTRIBUTED SYSTEMS','GO','JAVA','PYTHON','REDIS','C++','LLM SERVING','GOOGLE CLOUD','OPEN SOURCE','ML INFERENCE','ONNX','XGBOOST','PROMETHEUS','DOCKER','REACT','FASTAPI'];
 var tr=document.getElementById('ticker');
 words.concat(words).forEach(function(w){
   var d=document.createElement('div');d.className='ticker-item';
@@ -2481,7 +2521,7 @@ words.concat(words).forEach(function(w){
 });
 
 // TYPING
-var phrases=['Systems Engineer','Distributed Systems Builder','Open Source Contributor','ML Inference Engineer','Backend Engineer'];
+var phrases=['LLM Infrastructure','Distributed Systems Builder','Open Source Contributor','ML Inference Engineer','Backend Engineer'];
 var pi=0,ci=0,del=false;
 var tel=document.getElementById('typed');
 function typeLoop(){
@@ -2578,11 +2618,11 @@ document.getElementById('kclose').addEventListener('click',function(){document.g
   var W,H,cx,cy,R;
   var techs=[
     {n:'Go',c:'#00ADD8',s:14},{n:'Java',c:'#F89820',s:13},{n:'Python',c:'#3776AB',s:13},
-    {n:'Redis',c:'#DC382D',s:12},{n:'Docker',c:'#2496ED',s:12},{n:'Kubernetes',c:'#326CE5',s:11},
-    {n:'AWS',c:'#FF9900',s:12},{n:'GCP',c:'#4285F4',s:11},{n:'Kafka',c:'#888',s:11},
-    {n:'React',c:'#61DAFB',s:11},{n:'PostgreSQL',c:'#336791',s:10},{n:'gRPC',c:'#00B5E2',s:10},
+    {n:'Redis',c:'#DC382D',s:12},{n:'Docker',c:'#2496ED',s:12},{n:'C++',c:'#659AD2',s:12},
+    {n:'vLLM',c:'#a78bfa',s:12},{n:'GCP',c:'#4285F4',s:11},{n:'MLX',c:'#aaa',s:10},
+    {n:'React',c:'#61DAFB',s:11},{n:'PostgreSQL',c:'#336791',s:10},{n:'Kotlin',c:'#7F52FF',s:10},
     {n:'ONNX',c:'#005CED',s:10},{n:'XGBoost',c:'#189AB4',s:10},{n:'Prometheus',c:'#E6522C',s:10},
-    {n:'FastAPI',c:'#009688',s:10},{n:'JavaScript',c:'#F7DF1E',s:10},{n:'Spring Boot',c:'#6DB33F',s:9},
+    {n:'FastAPI',c:'#009688',s:10},{n:'JavaScript',c:'#F7DF1E',s:10},{n:'Vite',c:'#646CFF',s:9},
     {n:'Lua',c:'#7080AA',s:9},{n:'Linux',c:'#FCC624',s:9},{n:'k6',c:'#7D64FF',s:9},{n:'CI/CD',c:'#aaa',s:9}
   ];
   techs.forEach(function(t,i){
@@ -2656,10 +2696,10 @@ document.getElementById('kclose').addEventListener('click',function(){document.g
 // ━━━ STATS TICKER ━━━
 (function(){
   var items=[
-    '⚡ 71,000 RPS', '🎯 PR-AUC 0.87', '🔀 3 OSS PRs in Review',
-    '🔬 2 LMCache Bugs Found',
+    '🔬 2 LMCache Bugs Found', '👻 180 Crashes, 0 Answers Changed', '⚡ 48K RPS, 71K Cached',
+    '🔀 3 OSS PRs in Review',
     '🏗️ Distributed Systems', '🧠 ML Inference at Scale',
-    '📦 3 Systems Projects', '🌍 4 AI Applications'
+    '📦 7 Featured Projects', '📄 2 Technical Papers'
   ];
   var tr=document.getElementById('stats-ticker');
   if(tr){
@@ -2721,13 +2761,6 @@ document.getElementById('kclose').addEventListener('click',function(){document.g
 (function(){
   var secs=['hero','about','projects','experience','skills','education','cp','contact'];
   var dots=document.querySelectorAll('.sdot');
-  function scrollTo(id){document.getElementById(id)?.scrollIntoView({behavior:'smooth'});}
-  window.scrollTo=function(opts){
-    if(typeof opts==='object'&&opts.top!==undefined){window.scrollTo_orig(opts);}
-  };
-  var orig=window.scrollTo;
-  window.scrollTo_orig=Window.prototype.scrollTo.bind(window);
-
   var dotObs=new IntersectionObserver(function(entries){
     entries.forEach(function(en){
       if(!en.isIntersecting) return;
