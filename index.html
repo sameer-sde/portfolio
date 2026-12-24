@@ -134,7 +134,7 @@ td:last-child,thead th:last-child{padding-right:0}
   <figure class="wrap">
     <p class="answer" id="answer"><span class="a">Jack had been living on the island for as long as he could remember. He had grown up there, and he knew the island like the back</span><span class="cut">server killed here</span><span class="b">of his hand. He knew the best time to catch fish, the best spots to spot whales, and the best places to find wildflowers.</span></p>
     <figcaption>
-      <p>Part of a real answer from Revenant, one of my projects. The server writing it was killed at the mark. A second server finished it 3.6 seconds later, and all 250 tokens matched an answer with no crash.</p>
+      <p>Part of a real answer from Revenant, one of my projects. The server writing it was killed at the mark. A second server took over 0.5 seconds later, and all 250 tokens matched an answer with no crash.</p>
       <button type="button" id="replay">Replay the crash</button>
     </figcaption>
   </figure>
@@ -171,18 +171,21 @@ td:last-child,thead th:last-child{padding-right:0}
     <div>
       <h3>Revenant finishes an answer after its server dies</h3>
       <p>Another server can rebuild a lost answer and carry on, but tiny rounding differences can send it down a different path with no error to show for it.</p>
-      <p>I wrote a C++ engine and a Go router that keep answers exact when a worker is killed or frozen, and ran experiments on what makes recovered answers change.</p>
-      <p class="built">C++, Go, Python, MLX. Still in development.</p>
+      <p>I wrote a C++ engine and a Go router that keep answers exact when a worker is killed or frozen, and even when the router itself dies. The key is keeping the shape of the computation the same: moved to a different batch, even a perfect copy of the lost state changed 42 of 60 answers.</p>
+      <p>I also ran the router through 9,000 simulated crash scenarios. They exposed a real bug in my own design, which I fixed.</p>
+      <p class="built">C++, Go, Python, MLX, PyTorch. 215 Python tests. Tested on one machine.</p>
       <ul class="links">
         <li><a href="https://github.com/sameer-sde/revenant">Code</a></li>
-        <li><a href="https://github.com/sameer-sde/revenant#results-at-a-glance">Results</a></li>
-        <li><a href="https://github.com/sameer-sde/revenant/raw/main/docs/demo.gif">Crash recording</a></li>
+        <li><a href="https://github.com/sameer-sde/revenant/blob/main/docs/paper/revenant.pdf">Paper (draft)</a></li>
+        <li><a href="https://github.com/sameer-sde/revenant/raw/main/docs/demo.gif">Worker crash</a></li>
+        <li><a href="https://github.com/sameer-sde/revenant/raw/main/docs/demo_router.gif">Router crash</a></li>
       </ul>
     </div>
     <table>
       <caption>What happened to interrupted answers (BF16)</caption>
       <tbody>
-        <tr><th scope="row">Real kills and freezes, with the cluster</th><td class="good">0 of 180 changed</td></tr>
+        <tr><th scope="row">Workers and router really killed or frozen</th><td class="good">0 of 180 changed</td></tr>
+        <tr><th scope="row">Simulated crashes, 9,000 scenarios</th><td class="good">0 of 49,362 wrong</td></tr>
         <tr><th scope="row">Simple one-pass recovery, for comparison</th><td>47 of 76 changed</td></tr>
         <tr><th scope="row">Median pause, replaying everything</th><td>7.7 s</td></tr>
         <tr><th scope="row">Median pause, with a standby copy</th><td class="good">1.3 s</td></tr>
@@ -250,6 +253,7 @@ td:last-child,thead th:last-child{padding-right:0}
   <h2>Papers and writing</h2>
   <ul class="rows">
     <li><a href="https://github.com/sameer-sde/phantom-kv/blob/main/docs/paper/phantom.pdf">Phantom</a><span class="soft">Technical paper on testing LLM caches exactly, without GPUs or model weights.</span></li>
+    <li><a href="https://github.com/sameer-sde/revenant/blob/main/docs/paper/revenant.pdf">A crashed LLM answer can be continued exactly</a><span class="soft">Revenant paper, in draft. Why recovered answers change, and three rules that prevent it.</span></li>
     <li><a href="https://doi.org/10.5281/zenodo.22738012">Quantization on Apple Silicon</a><span class="soft">Technical paper from 360 runs. MLX was 17–64% faster than llama.cpp across three models.</span></li>
     <li><a href="https://github.com/sameer-sde/phantom-kv/blob/main/docs/blog/phantom.md">A model with no weights found two real bugs</a><span class="soft">How Phantom works, and the LMCache bugs it found.</span></li>
     <li><a href="https://dev.to/sameer_ahmed_/building-a-distributed-rate-limiter-that-handles-18769-reqs-with-redis-lua-scripts-1bpm">Building a distributed rate limiter</a><span class="soft">Atomic Redis scripts, and finding the real bottleneck.</span></li>
